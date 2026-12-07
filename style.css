@@ -71,3 +71,38 @@ body {
     max-width: 760px;
 
 }
+
+/* Boletin */
+.Boletin {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background:  #24282b;
+    color: #ffffff;
+    padding: 25px 10%;
+}
+
+.Boletin h2 {
+    font-size: 22px;
+}
+
+.Boletin form {
+    gap: 6px;
+}
+
+.Boletin input {
+    width: 260px;
+    height: 38px;
+    padding: 0 10px;
+    border: 1px solid #cccccc;
+    font-size: 14px;
+}
+
+.Boletin button {
+    background-color: #e8491d;
+    color: #ffffff;
+    height: 38px;
+    padding: 0 20px;
+    border: none;
+    font-size: 14px;
+}
