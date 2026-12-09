@@ -14,6 +14,7 @@ body {
 
 
 
+
 /* Inicio */
 
 /* Encabezado */
@@ -27,7 +28,7 @@ body {
     border-bottom: 5px solid #1293d4 ;
 }
 
-.Logo {
+.Encabezado h1 {
     color: #ffffff;
     font-size: 32px;
 }
@@ -38,7 +39,7 @@ body {
     gap: 40px;
 }
 
-.Enlaces {
+.Navegación a {
     text-decoration: none;
     color: #ffffff;
     font-size: 1rem;
@@ -62,11 +63,11 @@ body {
     color: #ffffff;
 }
 
-.Titulo {
+.Presentacion h2 {
     font-size: 55px;
 }
 
-.Subtitulo {
+.Presentacion p {
     font-size: 20px;
     max-width: 760px;
 
@@ -105,4 +106,39 @@ body {
     padding: 0 20px;
     border: none;
     font-size: 14px;
+}
+
+/* Columnas */
+
+.Columnas {
+    display: flex;
+    gap: 40px;
+    margin: 0 auto;
+    padding: 30px 0 45px;
+    text-align: center;
+}
+
+.Columnas article {
+    flex: 1;
+}
+
+.Columnas img {
+    width: 90px;
+    margin-bottom: 20px;
+}
+
+.Columnas h3 {
+    fort-size: 18px;
+    margin: 18px;
+}
+
+/* Pie de pagina */
+
+
+.PiePagina {
+    background-color: #1293d4;
+    color: #ffffff;
+    text-align: center;
+    padding: 32px 0;
+    font-size: 15px;
 }
