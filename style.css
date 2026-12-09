@@ -56,12 +56,9 @@ main {
 }
 
 
-/* main */
-
 /* Presentacion */
 .Presentacion {
     background-image: url(images/cabecera.jpg);
-    background-size: cover;
     background-position: center;
     height: 400px;
     display: flex;
@@ -153,4 +150,125 @@ main {
     text-align: center;
     padding: 32px 0;
     font-size: 15px;
+}
+
+/* Contacto */
+
+/* Contenido general */
+.Contenido {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px 0 30px;
+}
+
+.Informacion {
+    flex: 1;
+
+}
+
+/* Barra lateral */
+.Lateral {
+    width: 320px;
+    flex-shrink: 0;
+}
+
+.QueHacemos {
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 30px 15px;
+}
+
+.QueHacemos h3 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.Lateral img {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Informacion */
+
+.Informacion form {
+    display: flex;
+    flex-direction: column;
+}
+
+.Informacion label {
+    margin-bottom: 4px;
+}
+
+.Informacion input, .Informacion textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999999;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Informacion input {
+    height: 40px;
+}
+
+.Informacion textarea {
+    height: 130px;
+}
+
+.Informacion button {
+    height: 40px;
+    background-color: #e8491d;
+    color: #ffffff;
+    border: none;
+    font-size: 15px;
+}
+
+/* Nosotros */
+
+.Informacion h2 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.Informacion p {
+    margin-bottom: 15px;
+}
+
+.Destacado {
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.Informacion img {
+    width: 100%;
+    display: block;
+}
+
+/* Servicios */
+
+.Servicio {
+    background-color: #e6e6e6;
+    border: 1px solid #cccccc;
+    padding: 30px 20px;
+    margin-bottom: 6px;
+}
+
+.Servicio h3 {
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+.Servicio p {
+    margin-bottom: 10px;
+}
+
+.Servicio .Precio {
+    font-weight: bold;
+    margin-bottom: 0;
 }
